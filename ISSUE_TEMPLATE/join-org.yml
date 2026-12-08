@@ -1,0 +1,31 @@
+name: 申请加入 wish-motion 共创 / 提议新 Skill
+description: 申请加入 wish-motion 开源组织，或提议你想一起共建的 AI 视频 / 动效 / 声音 Skill
+title: "[Join] 申请加入 wish-motion："
+labels: ["community"]
+body:
+  - type: input
+    id: github_id
+    attributes:
+      label: 你的 GitHub 账号
+      placeholder: "@your-github-handle"
+    validations:
+      required: true
+  - type: dropdown
+    id: interest
+    attributes:
+      label: 最感兴趣的方向
+      options:
+        - 制作新的视频 / 动效 Skill
+        - Blender 3D / Three.js / WebGL 渲染管线
+        - 声音设计 / CC0 真乐器配乐 / 音效工具
+        - 教程文档、英文翻译与示例作品
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: intro
+    attributes:
+      label: 简单介绍一下你想做的 Skill 或过往作品链接
+      placeholder: 贴上你的 Demo、仓库链接或创意想法...
+    validations:
+      required: true
