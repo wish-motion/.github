@@ -1,6 +1,8 @@
 # 欢迎来到 wish-motion ✨
 
 > **想象力即片场** · Prompts → Code + 3D + Multi-Model AI + Real Acoustic Audio → Motion Graphics & Films.
+>
+> 🌐 **官方网站与可视化橱窗**：[**https://wish-motion.github.io**](https://wish-motion.github.io)
 
 `wish-motion` 是由 **Winhao** 发起的 AI 视频、程序化动效与原生声音创作开源组织。我们不只做单点前端特效组件，更专注于打通**「代码动画 + Blender 3D 物理渲染 + 多模型视觉协同 + CC0 真乐器原生配乐」**的全流程导演管线——让每一位创作者既能用 AI Agent 自动出片，也能对照保姆级大白话教程零门槛上手。
 
@@ -26,9 +28,11 @@ npx skills add wish-motion/skills
 
 ---
 
-### 2. 独立仓库镜像 — [`Win-Hao/music-mv`](https://github.com/Win-Hao/music-mv)
+### 2. 独立工具与代表作仓库
 
-`music-mv` 现已同步收录至 [`wish-motion/skills`](https://github.com/wish-motion/skills) 统一一键安装；原有独立仓库 [`Win-Hao/music-mv`](https://github.com/Win-Hao/music-mv) 继续保留供老用户使用。
+- **[`wish-motion/music-mv`](https://github.com/wish-motion/music-mv)**：纯代码 10 画风动画音乐 MV 引擎独立仓（原 `Win-Hao/music-mv` 已无损迁入，旧链接与安装命令永久重定向）。
+- **[`wish-motion/real-music`](https://github.com/wish-motion/real-music)**：40+ CC0 真乐器 Python 编曲引擎、宣传片悬崖骤停混音与拍点无缝接长独立工具库。
+- **[`wish-motion/wish-motion.github.io`](https://github.com/wish-motion/wish-motion.github.io)**：组织官方网站源码，托管于 [https://wish-motion.github.io](https://wish-motion.github.io)。
 
 ---
 
