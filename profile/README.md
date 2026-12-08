@@ -10,9 +10,9 @@
 
 ## 核心项目导航
 
-### 1. AI Agent Skills 聚合仓 — [`wish-motion/skills`](https://github.com/wish-motion/skills)
+### 1. AI Agent Skills 旗舰主仓 — [`wish-motion/skills`](https://github.com/wish-motion/skills)
 
-一条命令安装全套可复用视频、动效与声音技能（支持 Claude Code、Codex、Cursor、Antigravity 等所有兼容 `SKILL.md` 的 Agent）：
+一条命令安装全套可复用视频、动效与声音技能（支持 Claude Code、Codex、Cursor、Antigravity 等所有兼容 `SKILL.md` 的 Agent；原 `Win-Hao/music-mv` 已无损升级合入本仓，旧链接与安装命令自动重定向）：
 
 ```bash
 npx skills add wish-motion/skills
@@ -28,9 +28,8 @@ npx skills add wish-motion/skills
 
 ---
 
-### 2. 独立工具与代表作仓库
+### 2. 独立工具与官网仓库
 
-- **[`wish-motion/music-mv`](https://github.com/wish-motion/music-mv)**：纯代码 10 画风动画音乐 MV 引擎独立仓（原 `Win-Hao/music-mv` 已无损迁入，旧链接与安装命令永久重定向）。
 - **[`wish-motion/real-music`](https://github.com/wish-motion/real-music)**：40+ CC0 真乐器 Python 编曲引擎、宣传片悬崖骤停混音与拍点无缝接长独立工具库。
 - **[`wish-motion/wish-motion.github.io`](https://github.com/wish-motion/wish-motion.github.io)**：组织官方网站源码，托管于 [https://wish-motion.github.io](https://wish-motion.github.io)。
 
