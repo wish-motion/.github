@@ -16,22 +16,19 @@
 npx skills add wish-motion/skills
 ```
 
-首发包含（每个 Skill 均自带 **`SKILL.md` + `agents/openai.yaml` + 零门槛 `教程.md`**）：
+首发包含 3 套完整管线（每个 Skill 均自带 **`SKILL.md` + `agents/openai.yaml` + 零门槛 `教程.md`**）：
 
 - **`claude-promo`**：Claude 宣传片同款「圆弧地平线 & 同心圆」全动态匹配剪辑管线（独立开源复刻；三档共切线/同心圆底图 + AI 锁机位 + Blender 3D + Code-to-Video + 悬崖骤停组装与 QA）。
 - **`real-music`**：40+ 件已校准 CC0 公共领域真乐器采样按谱编排引擎（含短片悬崖骤停混音、6 项客观音频检查、以及无需采样库的现成 BGM 按拍点无缝接长工具）。
+- **`music-mv`**：10 种原生画风纯代码音乐 MV 制作引擎（像素、拼贴、蜡笔水彩、纸艺立体书、中国水墨、皮影、浮世绘、孔版印刷、1930s 橡皮管卡通、一笔画；单页按拍编排 + 逐字歌词 + 无头浏览器逐帧渲染与节奏质检）。
 
 👉 [浏览全部 Skills 与视觉动图橱窗](https://github.com/wish-motion/skills)
 
 ---
 
-### 2. 纯代码音乐 MV 引擎 — [`music-mv`](https://github.com/Win-Hao/music-mv)
+### 2. 独立仓库镜像 — [`Win-Hao/music-mv`](https://github.com/Win-Hao/music-mv)
 
-每一帧都由代码画出来的动画音乐 MV 制作 Skill 与六步教程：内置像素游戏、纸艺拼贴、蜡笔绘本、纸艺立体书、中国水墨、皮影戏、浮世绘、Risograph 孔版印刷、1930s 橡皮管卡通、一笔画 **10 种原生画风示范**，按音乐拍点与逐字歌词编排，无头浏览器逐帧渲染。
-
-```bash
-npx skills add Win-Hao/music-mv -g
-```
+`music-mv` 现已同步收录至 [`wish-motion/skills`](https://github.com/wish-motion/skills) 统一一键安装；原有独立仓库 [`Win-Hao/music-mv`](https://github.com/Win-Hao/music-mv) 继续保留供老用户使用。
 
 ---
 
