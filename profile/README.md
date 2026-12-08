@@ -53,3 +53,8 @@ npx skills add wish-motion/skills
 
 - **抖音 / B 站 / 小红书 / 视频号**：搜索 **Winhao学AI**（最新视频教程、拆解复盘与 Skill 演示都会第一时间更新）
 - **开源协作与反馈**：欢迎直接在对应仓库提 Issue 或 Pull Request 交流
+- **联系作者**：微信扫码添加（欢迎备注 `wish-motion` / 共创交流）
+
+<p align="left">
+  <img src="./wechat-qr.jpg" alt="Winhao 微信联系二维码" width="220">
+</p>
